@@ -31,7 +31,7 @@ import java.util.List;
 
 public class MainActivity extends AppCompatActivity implements TaskAdapter.Listener {
     public static final String URL =
-            "https://ivagulin.dedyn.io/pgrest/tasks";
+            "https://oneiro-mom.ru/pgrest/tasks";
 
     private final List<Task> tasks = new ArrayList<>();
     private TaskAdapter adapter;
